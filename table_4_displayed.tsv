@@ -1,0 +1,6 @@
+Variant / GRCh37	Effect / / other	UKB eBMD / β; P.NI	Follow-up effects and P	Osteoblast annotation
+rs10826861 / chr10:31,040,980	A / G	-0.0394; / 2.90e-106	BBJ OR 1.081; 3.60e-05 / TWB T β -0.017; 4.17e-04 / TWB Z β -0.019; 4.17e-04	ATAC+; ZEB1 (4-frag.) / BBJ set only
+rs903276 / chr10:31,053,282	C / G	-0.0402; / 2.90e-111	BBJ OR 1.089; 5.34e-06 / TWB T β -0.017; 4.47e-04 / TWB Z β -0.019; 4.27e-04	ATAC−; no called contact / EUR and BBJ sets
+rs947091 / chr10:31,054,186	G / A	-0.0404; / 8.40e-112	BBJ OR 1.089; 4.96e-06 / TWB T β -0.019; 1.55e-04 / TWB Z β -0.021; 1.45e-04	ATAC−; ZEB1 (4-frag.) / EUR and BBJ sets
+rs7554551 / chr1:68,665,023	T / C	-0.0254; / 3.80e-40	GEFOS hip: same; 1.21e-12 / Spine: same; 6.16e-16	ATAC+; WLS (4-frag.)
+rs939666 / chr7:38,110,394	C / T	-0.0711; / 3.40e-222	GEFOS hip: same; 6.83e-06 / Spine: same; 7.88e-06	ATAC+; EPDR1 (1-, 4-frag.); SFRP4 (4-frag.)

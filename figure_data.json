@@ -1,0 +1,71 @@
+{
+  "variants": {
+    "rs10826861": {
+      "pos37": 31040980,
+      "ukb": false,
+      "bbj": true,
+      "atac": true,
+      "contacts": {
+        "4frag": [
+          [
+            31040656,
+            31042372
+          ]
+        ]
+      }
+    },
+    "rs903276": {
+      "pos37": 31053282,
+      "ukb": true,
+      "bbj": true,
+      "atac": false,
+      "contacts": {
+        "4frag": []
+      }
+    },
+    "rs947091": {
+      "pos37": 31054186,
+      "ukb": true,
+      "bbj": true,
+      "atac": false,
+      "contacts": {
+        "4frag": [
+          [
+            31053347,
+            31055033
+          ]
+        ]
+      }
+    },
+    "rs7554551": {
+      "gef_p": [
+        1.205e-12,
+        6.155e-16
+      ]
+    },
+    "rs939666": {
+      "gef_p": [
+        6.828e-06,
+        7.878e-06
+      ]
+    }
+  },
+  "counts": [
+    [
+      "Discovery leads",
+      1095,
+      25
+    ],
+    [
+      "Evaluable at both DXA sites",
+      397,
+      12
+    ],
+    [
+      "Concordant at both sites",
+      12,
+      2
+    ]
+  ],
+  "dxa_threshold": 2.2831050228310503e-05
+}
